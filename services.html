@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marine Services, Training &amp; Equipment Support | BlueCurrent</title>
+  <meta name="description" content="Browse guided water sports, beginner training academies, advanced pelagic dives, private group charters, and pro-grade equipment support at BlueCurrent.">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('bc_theme');
+        var d = localStorage.getItem('bc_dir');
+        if (t === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+        if (d === 'rtl') document.documentElement.setAttribute('dir', 'rtl');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link id="bootstrap-css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <script>
+    if (document.documentElement.getAttribute('dir') === 'rtl') {
+      document.getElementById('bootstrap-css').href = 'https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.rtl.min.css';
+    }
+  </script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%2304243d'/%3E%3Cpath d='M12 36c6-7 13-7 19 0s13 7 21-2' stroke='%2300b4d8' stroke-width='5' stroke-linecap='round' fill='none'/%3E%3Cpath d='M16 46c5-5 11-5 16 0s11 5 16-2' stroke='%23ff6b5a' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a href="#main-content" class="bc-skip-link">Skip to main content</a>
+
+  <header class="bc-header">
+    <nav class="navbar navbar-expand-lg py-2" aria-label="Primary Navigation">
+      <div class="container">
+        <a class="bc-brand text-decoration-none" href="index.html">
+          <svg class="bc-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+            <rect width="48" height="48" rx="14" fill="#04243d"/>
+            <path d="M9 26c5-6 10-6 15 0s10 6 15-1" stroke="#00b4d8" stroke-width="3.6" stroke-linecap="round"/>
+            <path d="M12 34c4-4 8-4 12 0s8 4 12-1" stroke="#ff6b5a" stroke-width="3.2" stroke-linecap="round"/>
+            <circle cx="34" cy="14" r="3.2" fill="#48cae4"/>
+          </svg>
+          <span>Blue<span class="bc-text-turquoise">Current</span></span>
+        </a>
+
+        <div class="d-flex align-items-center gap-2 ms-auto order-lg-3">
+          <button type="button" class="bc-tool-btn" data-bc-rtl-toggle aria-label="Toggle RTL Layout">
+            <span class="bc-rtl-label bc-rtl-glyph">RTL</span>
+          </button>
+          <button type="button" class="bc-tool-btn" data-bc-theme-toggle aria-label="Toggle Dark Mode">
+            <i class="bi bi-moon-stars-fill"></i>
+          </button>
+          <a href="contact.html" class="btn-bc-coral d-none d-xl-inline-flex py-2 px-3 ms-1">Plan Adventure</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#bcNavbarMenu" aria-controls="bcNavbarMenu" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse order-lg-2" id="bcNavbarMenu">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-1 pt-3 pt-lg-0">
+            <li class="nav-item">
+              <a class="nav-link bc-nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link bc-nav-link" href="home-2.html">Home 2</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link bc-nav-link" href="about.html">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link bc-nav-link active" href="services.html">Services</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link bc-nav-link" href="blog.html">Blog</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link bc-nav-link" href="contact.html">Contact Us</a>
+            </li>
+          </ul>
+          <div class="d-lg-none pt-2 pb-3">
+            <a href="contact.html" class="btn-bc-coral w-100">Plan Your Adventure</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1: Services Overview Hero & Category Filter -->
+    <section id="services-hero" class="bc-page-hero">
+      <img src="assets/img/reef-03.jpg" alt="Aerial coral lagoon where BlueCurrent conducts water sports" class="bc-page-hero-bg">
+      <div class="container">
+        <nav class="bc-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="bi bi-chevron-right small bc-flip-rtl"></i>
+          <span>Services</span>
+        </nav>
+        <div class="row align-items-end g-4">
+          <div class="col-lg-8">
+            <span class="bc-eyebrow"><i class="bi bi-grid-3x3-gap-fill"></i> Guided Expeditions &amp; Academies</span>
+            <h1 class="bc-hero-title mb-3">Every Ocean Experience, Built with Precision</h1>
+            <p class="bc-lead mb-4" style="max-width: 44rem;">
+              From first-time coastal snorkelling and beginner surf academies to technical reef dives, private sailing charters, and full equipment support.
+            </p>
+            <div class="d-flex flex-wrap gap-2" role="tablist" aria-label="Filter Marine Services">
+              <button type="button" class="bc-hero-pill-btn active" data-service-filter="all">All Experiences</button>
+              <button type="button" class="bc-hero-pill-btn" data-service-filter="guided">Guided Tours</button>
+              <button type="button" class="bc-hero-pill-btn" data-service-filter="beginner">Beginner Friendly</button>
+              <button type="button" class="bc-hero-pill-btn" data-service-filter="advanced">Advanced</button>
+              <button type="button" class="bc-hero-pill-btn" data-service-filter="group">Group Charters</button>
+            </div>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <div class="bc-glass-card d-inline-block text-start">
+              <small class="d-block text-info text-uppercase fw-semibold">Catalog Status</small>
+              <strong id="servicesVisibleCount" class="fs-5 text-white">6 experiences shown</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Guided Water Sports Catalog -->
+    <section id="guided-catalog" class="bc-section">
+      <div class="container">
+        <div class="row g-4" id="servicesCatalogGrid">
+          <div class="col-md-6 col-lg-4 bc-service-item" data-categories="guided beginner advanced">
+            <article class="bc-card">
+              <div class="bc-card-media">
+                <img src="assets/img/scuba-03.jpg" alt="Scuba diver exploring coral reef">
+                <span class="bc-card-badge-float">Guided Dive &amp; Training</span>
+                <span class="bc-card-price-float">$145</span>
+              </div>
+              <div class="bc-card-body">
+                <div class="bc-card-meta">
+                  <span><i class="bi bi-clock"></i>4.5 Hours</span>
+                  <span><i class="bi bi-people"></i>Max 4:1 Ratio</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Deep Reef Scuba Expedition</h2>
+                <p class="small bc-text-secondary flex-grow-1 mb-3">
+                  Two guided boat dives on outer coral walls with full AquaLung regulators, computers, and marine naturalist briefing.
+                </p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top" style="border-color: var(--bc-border) !important;">
+                  <span class="bc-badge-aqua">Gear Included</span>
+                  <a href="service-details.html?activity=scuba-diving" class="fw-semibold small">Full Specs <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 bc-service-item" data-categories="guided beginner group">
+            <article class="bc-card">
+              <div class="bc-card-media">
+                <img src="assets/img/kayak-03.jpg" alt="Sea kayaker gliding along bioluminescent coastal bay">
+                <span class="bc-card-badge-float">Day Caves &amp; Night Glow</span>
+                <span class="bc-card-price-float">$92</span>
+              </div>
+              <div class="bc-card-body">
+                <div class="bc-card-meta">
+                  <span><i class="bi bi-clock"></i>3.5 Hours</span>
+                  <span><i class="bi bi-geo"></i>8.5 km Route</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Coastal Sea Cave Kayaking</h2>
+                <p class="small bc-text-secondary flex-grow-1 mb-3">
+                  Paddle composite touring kayaks beneath dramatic coastal cliffs, enter echoing sea arches, or experience glowing twilight blooms.
+                </p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top" style="border-color: var(--bc-border) !important;">
+                  <span class="bc-badge-aqua">Carbon Paddles</span>
+                  <a href="service-details.html?activity=sea-kayaking" class="fw-semibold small">Full Specs <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 bc-service-item" data-categories="guided beginner advanced">
+            <article class="bc-card">
+              <div class="bc-card-media">
+                <img src="assets/img/surf-03.jpg" alt="Surfer carving sunlit green wave">
+                <span class="bc-card-badge-float">ISA Surf Coaching</span>
+                <span class="bc-card-price-float">$110</span>
+              </div>
+              <div class="bc-card-body">
+                <div class="bc-card-meta">
+                  <span><i class="bi bi-clock"></i>3 Hours</span>
+                  <span><i class="bi bi-camera-video"></i>Video Breakdown</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Dawn Patrol Surf Coaching</h2>
+                <p class="small bc-text-secondary flex-grow-1 mb-3">
+                  Small-group wave coaching at Sandbar Bay and Emerald Point with custom board matching and channel navigation.
+                </p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top" style="border-color: var(--bc-border) !important;">
+                  <span class="bc-badge-coral">3:1 Max Coach</span>
+                  <a href="service-details.html?activity=surfing" class="fw-semibold small">Full Specs <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 bc-service-item" data-categories="guided group beginner">
+            <article class="bc-card">
+              <div class="bc-card-media">
+                <img src="assets/img/catamaran-03.jpg" alt="White cruising catamaran sailing toward green coastal islands">
+                <span class="bc-card-badge-float">Wind &amp; Island Sail</span>
+                <span class="bc-card-price-float">$165</span>
+              </div>
+              <div class="bc-card-body">
+                <div class="bc-card-meta">
+                  <span><i class="bi bi-clock"></i>5.5 Hours</span>
+                  <span><i class="bi bi-cup-hot"></i>Lunch Aboard</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Archipelago Catamaran Sail</h2>
+                <p class="small bc-text-secondary flex-grow-1 mb-3">
+                  Hands-on helm steering, twin lagoon snorkel anchorages, SUP boards on deck, and coastal lunch under clean sails.
+                </p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top" style="border-color: var(--bc-border) !important;">
+                  <span class="bc-badge-aqua">Up to 10 Guests</span>
+                  <a href="service-details.html?activity=catamaran-sailing" class="fw-semibold small">Full Specs <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 bc-service-item" data-categories="guided beginner group">
+            <article class="bc-card">
+              <div class="bc-card-media">
+                <img src="assets/img/reef-04.jpg" alt="Turquoise reef lagoon and catamaran anchorage">
+                <span class="bc-card-badge-float">Family Naturalist Tour</span>
+                <span class="bc-card-price-float">$78</span>
+              </div>
+              <div class="bc-card-body">
+                <div class="bc-card-meta">
+                  <span><i class="bi bi-clock"></i>3 Hours</span>
+                  <span><i class="bi bi-shield-check"></i>All Ages 6+</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Turtle Sanctuary Snorkel Safari</h2>
+                <p class="small bc-text-secondary flex-grow-1 mb-3">
+                  Calm shallow reef exploration alongside green sea turtles and butterflyfish with optional flotation vests and prescription masks.
+                </p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top" style="border-color: var(--bc-border) !important;">
+                  <span class="bc-badge-aqua">Free Photos</span>
+                  <a href="service-details.html?activity=coral-snorkelling" class="fw-semibold small">Full Specs <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4 bc-service-item" data-categories="guided advanced">
+            <article class="bc-card">
+              <div class="bc-card-media">
+                <img src="assets/img/freedive-02.jpg" alt="Freediver rising through golden ocean sunbeams">
+                <span class="bc-card-badge-float">Breathwork &amp; Depth</span>
+                <span class="bc-card-price-float">$135</span>
+              </div>
+              <div class="bc-card-body">
+                <div class="bc-card-meta">
+                  <span><i class="bi bi-clock"></i>3.5 Hours</span>
+                  <span><i class="bi bi-lungs"></i>3:1 Buddy Line</span>
+                </div>
+                <h2 class="h4 fw-bold mb-2">Blue Water Freediving Clinic</h2>
+                <p class="small bc-text-secondary flex-grow-1 mb-3">
+                  Diaphragmatic relaxation, Frenzel equalization mastery, and streamlined single-breath descents beside reef drop-offs.
+                </p>
+                <div class="d-flex justify-content-between align-items-center pt-2 border-top" style="border-color: var(--bc-border) !important;">
+                  <span class="bc-badge-coral">Carbon Fins</span>
+                  <a href="service-details.html?activity=freediving" class="fw-semibold small">Full Specs <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: Beginner Training Academies -->
+    <section id="beginner-training" class="bc-section bc-bg-surface">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 bc-reveal" style="max-width: 44rem;">
+          <span class="bc-eyebrow"><i class="bi bi-mortarboard-fill"></i> Beginner Training</span>
+          <h2 class="bc-section-title">Start From Zero with Confidence</h2>
+          <p class="bc-lead mb-0">No license or prior ocean sports background needed—every academy begins in calm, shallow water with patient certified mentors.</p>
+        </div>
+
+        <div class="row g-4 bc-reveal">
+          <div class="col-lg-4">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box mb-3"><i class="bi bi-droplet"></i></div>
+              <span class="bc-badge-aqua align-self-start mb-2">Half-Day Intro</span>
+              <h3 class="h4 fw-bold mb-2">First Breath Discover Scuba</h3>
+              <p class="small bc-text-secondary mb-3">Step into waist-deep lagoon water first to practice regulator clearing and hovering before visiting the 12m coral garden.</p>
+              <ul class="list-unstyled small bc-text-secondary mb-4 flex-grow-1">
+                <li class="mb-2"><i class="bi bi-check2 bc-text-turquoise me-2"></i>2:1 instructor ratio in shallow bay</li>
+                <li class="mb-2"><i class="bi bi-check2 bc-text-turquoise me-2"></i>All thermal wetsuits &amp; BCD included</li>
+                <li><i class="bi bi-check2 bc-text-turquoise me-2"></i>Credits toward PADI Open Water</li>
+              </ul>
+              <a href="service-details.html?activity=scuba-diving" class="btn-bc-outline w-100">See Scuba Academy</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box coral mb-3"><i class="bi bi-tsunami"></i></div>
+              <span class="bc-badge-coral align-self-start mb-2">3-Session Pack</span>
+              <h3 class="h4 fw-bold mb-2">Catch Your First Green Wave</h3>
+              <p class="small bc-text-secondary mb-3">Dry-sand pop-up posture drills, rip channel safety, and gentle waist-high rolling waves over clean white sandbars.</p>
+              <ul class="list-unstyled small bc-text-secondary mb-4 flex-grow-1">
+                <li class="mb-2"><i class="bi bi-check2 bc-text-coral me-2"></i>High-stability 8'6" soft-top surfboards</li>
+                <li class="mb-2"><i class="bi bi-check2 bc-text-coral me-2"></i>In-water push &amp; wave timing coaching</li>
+                <li><i class="bi bi-check2 bc-text-coral me-2"></i>UPF 50+ surf rashguard supplied</li>
+              </ul>
+              <a href="service-details.html?activity=surfing" class="btn-bc-outline w-100">See Surf Academy</a>
+            </div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box mb-3"><i class="bi bi-compass"></i></div>
+              <span class="bc-badge-aqua align-self-start mb-2">2.5-Hour Clinic</span>
+              <h3 class="h4 fw-bold mb-2">Coastal Kayak Foundations</h3>
+              <p class="small bc-text-secondary mb-3">Learn efficient torso rotation, J-stroke tracking, and calm self-rescue skills inside our wind-sheltered harbor basin.</p>
+              <ul class="list-unstyled small bc-text-secondary mb-4 flex-grow-1">
+                <li class="mb-2"><i class="bi bi-check2 bc-text-turquoise me-2"></i>Wide-beam stable tandem touring hulls</li>
+                <li class="mb-2"><i class="bi bi-check2 bc-text-turquoise me-2"></i>Guided sea cave exploration included</li>
+                <li><i class="bi bi-check2 bc-text-turquoise me-2"></i>Dry-bags &amp; snorkel stops included</li>
+              </ul>
+              <a href="service-details.html?activity=sea-kayaking" class="btn-bc-outline w-100">See Kayak Clinic</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: Advanced Adventures & Technical Expeditions -->
+    <section id="advanced-adventures" class="bc-section bc-bg-ocean">
+      <div class="container">
+        <div class="row align-items-center g-4 g-lg-5 bc-reveal">
+          <div class="col-lg-5">
+            <span class="bc-eyebrow"><i class="bi bi-lightning-fill"></i> Advanced Expeditions</span>
+            <h2 class="bc-section-title">Engineered for Seasoned Water Athletes</h2>
+            <p class="bc-lead mb-4">
+              Already certified or confident in dynamic open-water conditions? Step into deeper drift walls, multi-island crossings, and offshore sailing clinics.
+            </p>
+            <div class="bc-photo-frame ratio ratio-4x3">
+              <img src="assets/img/surf-04.jpg" alt="Advanced surfer carving inside turquoise barrel">
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <div class="bc-glass-card h-100">
+                  <span class="bc-badge-coral d-inline-block mb-2">AOW / Nitrox 32%</span>
+                  <h3 class="h5 fw-bold mb-2">Pelagic Drop-Off &amp; Drift Dives</h3>
+                  <p class="small text-white-50 mb-3">Deep outer reef canyons (24m–30m) featuring pelagic shark sightings, swim-through arches, and free Enriched Air tanks.</p>
+                  <a href="service-details.html?activity=scuba-diving" class="text-info small fw-semibold">Prerequisites &amp; Gear <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="bc-glass-card h-100">
+                  <span class="bc-badge-aqua d-inline-block mb-2">16 km Passage</span>
+                  <h3 class="h5 fw-bold mb-2">Full-Day Archipelago Traverse</h3>
+                  <p class="small text-white-50 mb-3">Single-cockpit expedition kayaks with rudder control crossing open channels alongside safety RIB support.</p>
+                  <a href="service-details.html?activity=sea-kayaking" class="text-info small fw-semibold">Prerequisites &amp; Gear <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="bc-glass-card h-100">
+                  <span class="bc-badge-aqua d-inline-block mb-2">RYA / Coastal</span>
+                  <h3 class="h5 fw-bold mb-2">Offshore Sail Trim &amp; Passage</h3>
+                  <p class="small text-white-50 mb-3">Hands-on twin-hull helm handling, spinnaker trim, tide-vector plotting, and multi-cove anchoring drills.</p>
+                  <a href="service-details.html?activity=catamaran-sailing" class="text-info small fw-semibold">Prerequisites &amp; Gear <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+              <div class="col-md-6">
+                <div class="bc-glass-card h-100">
+                  <span class="bc-badge-coral d-inline-block mb-2">AIDA Level 2+</span>
+                  <h3 class="h5 fw-bold mb-2">24m+ Blue Line Freedive Clinic</h3>
+                  <p class="small text-white-50 mb-3">Freefall posture refinement, mouthfill equalization prep, and deep safety buddy protocols along vertical reef lines.</p>
+                  <a href="service-details.html?activity=freediving" class="text-info small fw-semibold">Prerequisites &amp; Gear <i class="bi bi-arrow-right bc-flip-rtl"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Group Experiences & Private Ocean Charters -->
+    <section id="group-charters" class="bc-section">
+      <div class="container">
+        <div class="row g-5 align-items-center bc-reveal">
+          <div class="col-lg-6">
+            <span class="bc-eyebrow"><i class="bi bi-people"></i> Group Experiences</span>
+            <h2 class="bc-section-title">Private Charters for Families, Teams &amp; Clubs</h2>
+            <p class="bc-lead mb-4">
+              Combine snorkeling, paddleboarding, scuba, and catamaran dining into a seamless private itinerary crafted exclusively around your crew.
+            </p>
+            <div class="row g-3 mb-4">
+              <div class="col-sm-6">
+                <div class="p-3 rounded-4 border" style="background: var(--bc-surface); border-color: var(--bc-border) !important;">
+                  <strong class="d-block mb-1"><i class="bi bi-briefcase bc-text-turquoise me-2"></i>Corporate Offsites</strong>
+                  <small class="bc-text-secondary">Half or full-day team sailing regattas &amp; reef challenges.</small>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="p-3 rounded-4 border" style="background: var(--bc-surface); border-color: var(--bc-border) !important;">
+                  <strong class="d-block mb-1"><i class="bi bi-heart bc-text-coral me-2"></i>Multi-Gen Families</strong>
+                  <small class="bc-text-secondary">Calm lagoon stops welcoming ages 6 to 75 aboard one boat.</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-4 rounded-4 border" style="background: var(--bc-card-bg); border-color: var(--bc-border) !important; box-shadow: var(--bc-shadow-sm);">
+              <div class="d-flex justify-content-between align-items-center mb-2">
+                <label for="charterGuestsRange" class="fw-bold font-display mb-0">Interactive Group Estimator</label>
+                <span class="bc-badge-coral" id="charterGuestsVal">8 Guests</span>
+              </div>
+              <input type="range" class="form-range my-2" min="4" max="24" step="2" value="8" id="charterGuestsRange">
+              <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-2">
+                <div>
+                  <small class="d-block bc-text-muted" id="charterVesselRec">28ft Express Dive &amp; Snorkel RIB</small>
+                  <strong class="bc-text-turquoise" id="charterPriceEstimate">Est. $920 ($115/guest)</strong>
+                </div>
+                <a id="charterRequestLink" href="contact.html?activity=catamaran-sailing&amp;guests=8#enquiry-form" class="btn-bc-coral py-2 px-3">Request Charter</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="bc-photo-frame ratio ratio-4x3">
+              <img src="assets/img/catamaran-04.jpg" alt="Private BlueCurrent group charter catamaran sailing past coastal islands">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Equipment Support & Service Highlights (Rental Included Here) -->
+    <section id="equipment-support" class="bc-section bc-bg-surface-alt">
+      <div class="container">
+        <div class="text-center mx-auto mb-5 bc-reveal" style="max-width: 44rem;">
+          <span class="bc-eyebrow"><i class="bi bi-tools"></i> Equipment Support &amp; Highlights</span>
+          <h2 class="bc-section-title">Pro-Grade Gear Maintained Every Dawn</h2>
+          <p class="bc-lead mb-0">Travel light—every guided tour and training course includes full high-spec marine hardware serviced in our Pier 4 Workshop, with standalone day rental available for certified guests.</p>
+        </div>
+
+        <div class="row g-4 bc-reveal">
+          <div class="col-md-6 col-lg-3">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box mb-3"><i class="bi bi-cpu"></i></div>
+              <h3 class="h5 fw-bold mb-2">Dive &amp; Snorkel Locker</h3>
+              <p class="small bc-text-secondary mb-0">Balanced AquaLung regulators, wrist dive computers, 3mm/5mm suits, dry-top snorkels, and -1.5 to -6.0 prescription masks.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box coral mb-3"><i class="bi bi-moisture"></i></div>
+              <h3 class="h5 fw-bold mb-2">Surf &amp; Foil Quiver</h3>
+              <p class="small bc-text-secondary mb-0">40+ regularly re-waxed longboards, epoxy fishes, performance shortboards, urethane leashes, and mineral zinc sticks.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box mb-3"><i class="bi bi-shield-check"></i></div>
+              <h3 class="h5 fw-bold mb-2">Kayak &amp; Rigging Fleet</h3>
+              <p class="small bc-text-secondary mb-0">Featherlight carbon touring paddles, single &amp; tandem composite sea kayaks, 20L dry-bags, and ISO-certified PFDs.</p>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-3">
+            <div class="bc-card p-4">
+              <div class="bc-icon-box coral mb-3"><i class="bi bi-umbrella"></i></div>
+              <h3 class="h5 fw-bold mb-2">Pier 4 Guest Perks</h3>
+              <p class="small bc-text-secondary mb-0">100% free weather rescheduling, coastal shuttle pickup, freshwater rinse showers, lockers, and post-session herbal tea bar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- Shared Footer -->
+  <footer class="bc-footer">
+    <div class="container">
+      <div class="row g-4 pb-5">
+        <div class="col-lg-4">
+          <a class="bc-brand text-white text-decoration-none mb-3 d-inline-flex" href="index.html">
+            <svg class="bc-brand-mark" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <rect width="48" height="48" rx="14" fill="#073b5e"/>
+              <path d="M9 26c5-6 10-6 15 0s10 6 15-1" stroke="#00b4d8" stroke-width="3.6" stroke-linecap="round"/>
+              <path d="M12 34c4-4 8-4 12 0s8 4 12-1" stroke="#ff6b5a" stroke-width="3.2" stroke-linecap="round"/>
+              <circle cx="34" cy="14" r="3.2" fill="#48cae4"/>
+            </svg>
+            <span>Blue<span class="bc-text-aqua">Current</span></span>
+          </a>
+          <p class="small mb-3" style="max-width: 22rem;">
+            International water sports and marine expedition center dedicated to safe ocean exploration, certified instruction, and thriving coral ecosystems.
+          </p>
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <span class="badge rounded-pill text-bg-dark border border-info border-opacity-25">PADI 5-Star IDC</span>
+            <span class="badge rounded-pill text-bg-dark border border-info border-opacity-25">ISA Surf School</span>
+            <span class="badge rounded-pill text-bg-dark border border-info border-opacity-25">Green Fins</span>
+          </div>
+          <div class="d-flex gap-2">
+            <a href="contact.html#social-community" class="bc-social-btn" aria-label="BlueCurrent Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="contact.html#social-community" class="bc-social-btn" aria-label="BlueCurrent YouTube"><i class="bi bi-youtube"></i></a>
+            <a href="contact.html#social-community" class="bc-social-btn" aria-label="BlueCurrent TikTok"><i class="bi bi-tiktok"></i></a>
+            <a href="contact.html#social-community" class="bc-social-btn" aria-label="BlueCurrent Strava"><i class="bi bi-compass"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="bc-footer-title">Quick Links</h3>
+          <ul class="bc-footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="home-2.html">Home 2</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4 col-lg-2">
+          <h3 class="bc-footer-title">More</h3>
+          <ul class="bc-footer-links">
+            <li><a href="service-details.html">Service Details</a></li>
+            <li><a href="blog-details.html">Featured Story</a></li>
+            <li><a href="coming-soon.html">Coral Cove Launch</a></li>
+            <li><a href="404.html">Harbor Chart (404)</a></li>
+          </ul>
+        </div>
+
+        <div class="col-md-4 col-lg-4">
+          <h3 class="bc-footer-title">Marina Pier 4 Desk</h3>
+          <p class="small mb-2"><i class="bi bi-geo-alt bc-text-aqua me-2"></i>Marina Cove Pier 4, Emerald Harbor</p>
+          <p class="small mb-2"><i class="bi bi-telephone bc-text-aqua me-2"></i>+1 (555) 284-9100 &bull; Daily 06:30-19:00</p>
+          <p class="small mb-3"><i class="bi bi-envelope bc-text-aqua me-2"></i>crew@bluecurrent.ocean</p>
+          <form data-bc-email-form class="mt-2" novalidate>
+            <label for="footerEmailServices" class="form-label small text-white-50">Swell &amp; Reef Dispatches</label>
+            <div class="input-group">
+              <input id="footerEmailServices" type="email" class="form-control form-control-sm" placeholder="Your email address" required>
+              <button class="btn btn-info text-white fw-semibold px-3" type="submit">Join</button>
+            </div>
+            <div class="bc-email-status"></div>
+          </form>
+        </div>
+      </div>
+
+      <div class="pt-4 border-top border-light border-opacity-10 d-flex flex-wrap justify-content-between align-items-center gap-2 small">
+        <span>&copy; 2026 BlueCurrent Marine Adventures. All rights reserved.</span>
+        <span>Layout: <strong id="footerDirStatus">LTR</strong> &bull; <a href="contact.html" class="text-info">Weather &amp; Tide Policy</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <button type="button" id="bcBackToTop" class="bc-back-to-top" aria-label="Back to top"><i class="bi bi-arrow-up fs-5"></i></button>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/forms.js"></script>
+</body>
+</html>
